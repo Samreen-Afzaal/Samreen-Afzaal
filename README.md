@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Samreen .</h1>
+<h1 align="center">Greetings!, I'm Samreen .</h1>
 
 <p align="center">
-  <strong>Software Engineering Student | MERN Stack Developer</strong>
+  <strong>Software Engineering Student | MERN Stack Developer | System Designer </strong>
 </p>
 
 <p align="center">
@@ -10,11 +10,11 @@
 
 ---
 
-<h2>👩‍💻 About Me</h2>
+<h2> About Me</h2>
 
 <p>
 I'm a Software Engineering student and MERN Stack Developer who enjoys building web applications
-and understanding what happens behind the code.
+and understanding what happens behind the code.I belive in making softwares that are not only Beneficial but solves real time problems.
 </p>
 
 <p>
